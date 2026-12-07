@@ -36,6 +36,10 @@
 
 LeadershipGuide is a Turkish leadership coaching chatbot built as a retrieval-augmented generation pipeline. It answers from a Weaviate vector store of transcribed leadership interviews, with a Google Search fallback when the stored content does not fit the question. GPT-4o checks relevance and writes the answers, and a Streamlit interface serves the chat. It is the Weaviate variant of the Leadership Coach chatbot.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/Weaviate-Based-LeadershipGuide-Chatbot/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/Weaviate-Based-LeadershipGuide-Chatbot" alt="Avatars of the people who contributed to LeadershipGuide"></a>
+</p>
+
 ---
 
 ## Why LeadershipGuide
