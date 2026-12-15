@@ -42,6 +42,14 @@ LeadershipGuide is a Turkish leadership coaching chatbot built as a retrieval-au
 
 ---
 
+## Sponsors
+
+Want to support us? For sponsorship inquiries: **[founders@eschatialabs.com](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Weaviate-Based-LeadershipGuide-Chatbot)**
+
+We need your support to share this work with the world.
+
+<a href="mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Weaviate-Based-LeadershipGuide-Chatbot"><img src="https://raw.githubusercontent.com/EschatiaLabs/.github/main/assets/sponsor/your-logo-en.svg" alt="Your logo here" width="240" height="80"></a>
+
 ## Why LeadershipGuide
 
 The pipeline keeps the interview chunks in a vector database.
@@ -154,3 +162,7 @@ If LeadershipGuide is useful to you, a ⭐ helps other people find it.
 [Apache License 2.0](LICENSE). Photos behind the screenshots are credited in [docs/assets/readme/CREDITS.md](docs/assets/readme/CREDITS.md).
 
 [![views](https://hits.sh/github.com/mertkayacs/Weaviate-Based-LeadershipGuide-Chatbot.svg?view=today-total&style=flat-square&label=views&color=4F7A63&labelColor=1E2A38)](https://github.com/mertkayacs/Weaviate-Based-LeadershipGuide-Chatbot)
+
+---
+
+<sub>Like this project? [Become a sponsor](mailto:founders@eschatialabs.com?subject=Sponsorship%20inquiry%3A%20Weaviate-Based-LeadershipGuide-Chatbot) and see your company or product here.</sub>
